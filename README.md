@@ -60,8 +60,15 @@ I'm interested in collaborating on open-source projects involving **TypeScript, 
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
-![](https://github-readme-stats.vercel.app/api?username=maharjansujal\&theme=dark\&hide_border=true\&include_all_commits=false\&count_private=false)
+<div align="center">
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maharjansujal\&theme=dark\&hide_border=true\&include_all_commits=false\&count_private=false\&layout=compact)
+<img src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=maharjansujal&show_icons=true&theme=dark" alt="Sujal's GitHub Stats" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=maharjansujal&theme=dark&hide_border=true" alt="Sujal's GitHub Streak" />
+
+</div>
+
